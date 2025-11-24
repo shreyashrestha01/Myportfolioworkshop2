@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f5f5f5;
+    color: #333;
+    padding: 0 20px;
+}
+
+#video-background {
+    position: absolute;
+    inset: 0;
+    top: 0;
+    left: 0;
+    border: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+header {
+    position: relative;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.nav-links {
+list-style: none;
+display: none; 
+flex-direction: column;
+width: 100%;
+text-align: center;
+}
+
+.nav-links.open{
+    display:flex
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #222;
+    padding: 15px 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+
+main section {
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+    color: #4a4a8f;
+}
+
+
+.project img {
+    width: 50%;
+    max-width: 200px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px;
+    background: #4a4a8f;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #333;
+}
+
+
+footer {
+    text-align: center;
+    padding:  0;
+    margin-top: 40px;
+    background: #222;
+    color: white;
+}
+
+@media screen and (min-width: 768px) {
+
+.navbar {
+flex-direction: row; 
+justify-content: space-between;
+}
+.nav-links {
+display: flex; 
+flex-direction: row;
+width: auto;
+}
+.menu-toggle {
+display: none; 
+}
+
+section {
+padding: 4rem 8%;
+}
+}
+
